@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="barber.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,500&family=Potta+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <h1>Neueröffnung!</h1>
+    </div>
+
+    <div class="containerOne">
+        <div class="barber">
+            <div class="block">
+                <h4 class="days"></h4>
+                <h3 class="days-text">TAGE</h3>
+            </div>
+        </div>
+    
+        <div class="barber">
+            <div class="block">
+                <h4 class="hours"></h4>
+                <h3 class="hours-text">STUNDEN</h3>
+            </div>
+        </div>
+    
+        <div class="barber">
+            <div class="block">
+                <h4 class="minutes"></h4>
+                <h3 class="minutes-text">MINUTEN</h3>
+            </div>
+        </div>
+    
+        <div class="barber">
+            <div class="block">
+                <h4 class="seconds"></h4>
+                <h3 class="seconds-text">SEKUNDEN</h3>
+            </div>
+        </div>
+    </div>
+<br>
+<br>
+<br>
+    <div class="container">
+        <div class="item one selected">
+            <h4 class="test">Silbernes-Paket</h4>
+            <p class="par">Haarschnitt und Nassrasur</p>
+            <p class="price">35 Euro</p>
+        </div>
+
+        <div class="item two">
+            <h4 class="test">Goldenes-Paket</h4>
+            <p class="par">Silbernes-Paket + Gesichtshaarentfernung und Kopfmassage</p>
+            <p class="price">50 Euro</p>
+        </div>
+
+        <div class="item three">
+            <h4 class="test">Platin-Paket</h4>
+            <p class="par">Goldenes-Paket + Styling und Pflegecreme</p>
+            <p class="price">65 Euro</p>
+        </div>
+
+        <div class="item four">
+            <h4 class="test">Alles für Ihren Bart</h4>
+            <p class="par">Waschen, Konturrasur und Pflege</p>
+            <p class="price">25 Euro</p>
+        </div>
+
+        <div class="item five">
+            <h4 class="test">Produkte</h4>
+            <p class="par">Unsere Produkte können Sie bei uns erwerben.</p>
+            <p class="price">Auf anfrage</p>
+        </div>
+    </div>
+
+
+    <div class="header">
+        <h3 class="kontakt">Kontaktieren Sie uns!</h3>
+    </div>
+
+    <form action="https://formspree.io/f/xqknozoj" method="POST">
+        <div class="header">
+            <label>
+                Ihre Email:
+                <input type="email" class="text-input" name="email" placeholder="Email Adresse..." required="">
+            </label>
+        </div>
+        <br>
+        <div class="header">
+            <label>
+                Ihre Nachricht:
+                <textarea class="text-input" placeholder="Ihre Nachricht..." name="message" required=""></textarea>
+            </label>
+        </div>
+        <br>
+        <div class="header">
+            <button class="btn" type="submit">Abschicken</button>
+        </div>
+    </form>
+<script src="script.js"></script>
+</body>
+</html>
